@@ -2,8 +2,43 @@
 Postman Installation Guide: For Windows
 =======================================
 
-Introduction
-------------
-This covers what you need to know before writing the installation guide.
++--------------+--------------------------------------------+
+|Prerequisites |A 64-bit version of Windows, as Postman does|
+|              |not support 32-bit Windows.                 |
++--------------+--------------------------------------------+
+
+Download Postman
+------------------------
+1. Open your web browser and visit the `Postman download page. <https://www.postman.com/downloads/>`_
+
+
+2. Click the Windows (64-bit) download button. The installer will begin downloading.
+
+Run the Installer
+------------------------
+1. Locate the downloaded installer file (e.g., ``Postman-win64-setup.exe``) in your **Downloads** folder.
+2. Double-click the installer to start the installation process.
+3. The Postman installer will automatically extract files and install the application.
+
+    - No additional input is typically required.
+4. Wait for the installation to complete. Postman will launch automatically once installed. 
+
+
+Sign in or Create an Account
+----------------------------
+1. When Postman opens for the first time:
+
+   - Sign in with your Postman account, or
+   - Create a new account if you don't already have one.
+
+Verify Installation
+----------------------------
+1. Confirm that Postman launches successfully and that you can access its features, such as creating a new request or workspace.
+
+
+Optional: Add Postman to the Start Menu or Taskbar
++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+1. Right-click the Postman shortcut in the Start menu.
+2. Select **Pin to Start** or **Pin to Taskbar** for quick access.
 
 
